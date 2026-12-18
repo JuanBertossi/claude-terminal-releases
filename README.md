@@ -17,6 +17,16 @@ Listo. **F1** abre la ayuda en cualquier momento.
 
 Usan los conectores de tu cuenta de claude.ai. Si ya los tenés conectados en Claude Desktop, funcionan solos. Si no: claude.ai → *Configuración* → *Conectores* → conectá **Atlassian**, **Gmail** y **Google Calendar**. **Alt+A** abre los avisos.
 
+## Consejo: gastar menos tokens
+
+La skill **Caveman** hace que Claude conteste más corto. No se instala sola; si querés probarla, adentro de Claude Terminal escribí, una línea por vez:
+
+```
+/plugin marketplace add JuliusBrussee/caveman
+/plugin install caveman@caveman
+/caveman ultra
+```
+
 ## Actualizar
 
 No hace falta volver a instalar. Cuando hay una versión nueva, la terminal muestra arriba **⬆ versión X · Alt+U**: apretá **Alt+U** y la próxima vez que la abras ya es la nueva.
